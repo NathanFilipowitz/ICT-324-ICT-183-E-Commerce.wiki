@@ -1,12 +1,11 @@
-## 1. A01 Broken-Access-Control
-### 1.1. SQL
+## 1. SQL
 Nous avons utilisé la requête SQL suivante:
 ```SQL
 SELECT * FROM commands WHERE id = $orderId AND clients_id = $clientId`
 ```
 pour vérifier si l'utilisateur à un lien à la commande recherchée.
 
-### 1.2. Jason Web Token (JWT)
+## 2. Jason Web Token (JWT)
 Nous avons implémenté une vérification de l'utilisateur avec un JWT pour authentifier son identité via serveur avec le package: `jasonwebtoken` comme ceci:
 
 1. **Génération**:
