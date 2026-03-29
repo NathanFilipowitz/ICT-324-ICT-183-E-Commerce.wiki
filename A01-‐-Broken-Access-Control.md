@@ -16,8 +16,7 @@ variable `user`:
 {
   id: 1,
   name: "John Doe",
-  username: "john.d",
-  password: "john123",
+  username: "john.d"
 }
 ```
 
