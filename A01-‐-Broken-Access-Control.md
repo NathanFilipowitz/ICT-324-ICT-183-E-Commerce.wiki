@@ -15,9 +15,9 @@ variable `user`:
 ```json
 {
   id: 1,
-  name: "Alice Smith",
-  username: "alice.s",
-  password: "pass123",
+  name: "John Doe",
+  username: "john.d",
+  password: "john123",
 }
 ```
 
