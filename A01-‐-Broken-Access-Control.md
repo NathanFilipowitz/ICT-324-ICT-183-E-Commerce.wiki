@@ -9,6 +9,20 @@ pour vérifier si l'utilisateur à un lien à la commande recherchée.
 Nous avons implémenté une vérification de l'utilisateur avec un JWT pour authentifier son identité via serveur avec le package: `jasonwebtoken` comme ceci:
 
 1. **Génération**:
+
+variable `user`:
+
+```json
+{
+  id: 1,
+  name: "Alice Smith",
+  username: "alice.s",
+  password: "pass123",
+}
+```
+
+création token:
+
 ```javascript
 jwt.sign(user, process.env.ACCESS_TOKEN_SECRET, {expiresIn: '1h'});
 ```
