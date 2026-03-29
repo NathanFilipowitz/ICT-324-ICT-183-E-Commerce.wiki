@@ -1,5 +1,5 @@
 ## 1. XSS
-La sécurité XSS est protégée via `react-router-dom` où la méthode `useSearchParams()` qui appelle `searchParams.get()` lit l'entrée utilisateur par tu texte littéral et traduit la caractère spéciaux. 
+La sécurité XSS est protégée via `react-router-dom` où la méthode `useSearchParams()` qui appelle `searchParams.get()` lit l'entrée utilisateur par du texte littéral et traduit la caractère spéciaux. 
 Par exemple: 
 - `'` -> `%27`
 - `<` -> `&lt;`
