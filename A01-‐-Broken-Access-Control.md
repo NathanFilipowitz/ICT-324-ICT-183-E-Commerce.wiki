@@ -6,7 +6,7 @@ SELECT * FROM commands WHERE id = $orderId AND clients_id = $clientId`
 pour vérifier si l'utilisateur à un lien à la commande recherchée.
 
 ## 2. Jason Web Token (JWT)
-Nous avons implémenté une vérification de l'utilisateur avec un JWT pour authentifier son identité via serveur avec le package: `jasonwebtoken` comme ceci:
+Nous avons implémenté une vérification de l'utilisateur avec un JWT pour authentifier son identité via serveur avec le package `jasonwebtoken`:
 
 1. **Génération**:
 
@@ -21,7 +21,7 @@ variable `user`:
 }
 ```
 
-création token avec clé secrète et expiration:
+création du token avec clé secrète:
 
 ```javascript
 jwt.sign(user, process.env.ACCESS_TOKEN_SECRET, {expiresIn: '1h'});
@@ -40,7 +40,16 @@ fetch(`/api/order/${id}`, {
     }  
 })
 ```
+4. **Contrôle de l'expiration**
+```javascript
+Date.now() >= exp * 1000
+```
 4. **Lecture**:
+- *Backend*
 ```javascript
 localStorage.getItem("JWT");
+```
+- *Frontend* avec `jwt-decode`
+```javascript
+const { id, name, username } = jwtDecode(token);
 ```
