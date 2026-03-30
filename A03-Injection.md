@@ -10,6 +10,6 @@ Et donc le script ne peut être exécuté
 ## 2. SQL Injection
 La protection contre l'injection SQL à été effectuée grâce au [[requêtes paramétrées de bun](https://bun.com/docs/runtime/sqlite)](https://bun.com/docs/runtime/sqlite). Nous avons utilisé la méthode query():
 ```javascript
-const query = db.query("SELECT * FROM foo WHERE bar = $bar")all({ $bar: "bar" });
+const query = db.query("SELECT * FROM foo WHERE bar = $bar").all({ $bar: "bar" });
 ```
 La méthode `get()` de bun permet de limiter la recherche à une ligne quand il est nécessaire (remplace `LIMIT 1` de SQL).
