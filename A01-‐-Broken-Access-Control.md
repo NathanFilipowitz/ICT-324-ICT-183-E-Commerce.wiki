@@ -40,6 +40,17 @@ fetch(`/api/order/${id}`, {
 })
 ```
 4. **Contrôle de l'expiration**
+- token reçu:
+```json
+{
+  id: 1,
+  name: 'Alice Smith',
+  username: 'alice.s',
+  iat: 1774858337,
+  exp: 1774861937
+}
+```
+- check expiration:
 ```javascript
 Date.now() >= exp * 1000
 ```
