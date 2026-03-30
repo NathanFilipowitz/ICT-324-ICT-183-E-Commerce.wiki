@@ -6,7 +6,7 @@ SELECT * FROM commands WHERE id = $orderId AND clients_id = $clientId`
 pour vérifier si l'utilisateur à un lien à la commande recherchée.
 
 ## 2. Jason Web Token (JWT)
-Nous avons implémenté une vérification de l'utilisateur avec un JWT pour authentifier son identité via serveur avec le package `jasonwebtoken`:
+Nous avons implémenté une vérification de l'utilisateur avec un JWT pour authentifier son identité via serveur avec le package `jasonwebtoken` à l'aide d'un [Tuto Authentification](https://wawasensei.dev/tuto/tuto-authentification-refresh-json-web-token-en-nodejs-avec-express):
 
 1. **Génération**:
 
