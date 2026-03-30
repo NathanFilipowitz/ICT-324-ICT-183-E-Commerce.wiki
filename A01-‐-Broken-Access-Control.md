@@ -43,12 +43,16 @@ fetch(`/api/order/${id}`, {
 ```javascript
 Date.now() >= exp * 1000
 ```
-4. **Lecture**:
-- *Backend*
+5. **Vérification**
+```javascript
+jwt.verify(token, process.env.ACCESS_TOKEN_SECRET);
+```
+6. **Récupération**
 ```javascript
 localStorage.getItem("JWT");
 ```
-- *Frontend* avec `jwt-decode`
+7. **Lecture**:
+Avec `jwt-decode`
 ```javascript
 const { id, name, username } = jwtDecode(token);
 ```
